@@ -1,0 +1,6 @@
+streamlit
+ollama
+python-dotenv
+fastapi
+uvicorn
+pydantic
